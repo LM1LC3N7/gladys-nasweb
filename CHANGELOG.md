@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice for NASweb in the README, docs and third-party notices
+
 ## [0.1.2] - 2026-12-03
 
 ### Security

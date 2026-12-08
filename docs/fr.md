@@ -178,3 +178,5 @@ de série). Une fois la commande partie, la réponse est l’une de :
   les états ».
 - _« Module injoignable »_ : vérifiez l’adresse du module et que sa page web
   s’ouvre.
+
+NASweb et son logo sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec nasWebio ni approuvée par nasWebio.

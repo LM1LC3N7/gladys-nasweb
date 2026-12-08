@@ -168,3 +168,5 @@ Before each command the integration reads the identity of the module again
 - _"status(es) refused: they came from 172…"_: see "How the states arrive".
 - _"Module unreachable"_: check the address of the module and that its web
   page opens.
+
+NASweb and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by nasWebio.

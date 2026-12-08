@@ -37,3 +37,5 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
+
+NASweb and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by nasWebio.

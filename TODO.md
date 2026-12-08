@@ -20,6 +20,7 @@ local TLS server and the real receiver on the loopback.
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): no logo: manufacturer site unreadable (nasweb.pl connection refused, nasweb.eu answers 466/anti-bot and is not fetched further); owner unreadable, so 'their respective owner'.
 - **Version 0.1.0 set by hand** in `package.json`, `package-lock.json`, the
   manifest and both `docker_image` tags (`ghcr.io/lm1lc3n7/gladys-nasweb:0.1.0`,
   main and `nasweb-push`): the first patch release gives 0.1.1.
